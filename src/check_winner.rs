@@ -1,0 +1,39 @@
+use crate::inputs::Spielfeld;
+
+pub fn check_winner(board: &[Spielfeld; 9]) -> Option<bool> {
+    if board[0] == board[1] && board[1] == board[2] && board[1] == Spielfeld::X {
+        Some(true)
+    } else if board[0] == board[1] && board[1] == board[2] && board[1] == Spielfeld::O {
+        Some(false)
+    } else if board[0] == board[3] && board[3] == board[6] && board[3] == Spielfeld::X {
+        Some(true)
+    } else if board[0] == board[3] && board[3] == board[6] && board[3] == Spielfeld::O {
+        Some(false)
+    } else if board[0] == board[4] && board[4] == board[8] && board[4] == Spielfeld::X {
+        Some(true)
+    } else if board[0] == board[4] && board[4] == board[8] && board[4] == Spielfeld::O {
+        Some(false)
+    } else if board[1] == board[4] && board[4] == board[7] && board[4] == Spielfeld::X {
+        Some(true)
+    } else if board[1] == board[4] && board[4] == board[7] && board[4] == Spielfeld::O {
+        Some(false)
+    } else if board[2] == board[4] && board[4] == board[6] && board[4] == Spielfeld::X {
+        Some(true)
+    } else if board[2] == board[4] && board[4] == board[6] && board[4] == Spielfeld::O {
+        Some(false)
+    } else if board[2] == board[5] && board[5] == board[8] && board[5] == Spielfeld::X {
+        Some(true)
+    } else if board[2] == board[5] && board[5] == board[8] && board[5] == Spielfeld::O {
+        Some(false)
+    } else if board[3] == board[4] && board[4] == board[5] && board[4] == Spielfeld::X {
+        Some(true)
+    } else if board[3] == board[4] && board[4] == board[5] && board[4] == Spielfeld::O {
+        Some(false)
+    } else if board[6] == board[7] && board[7] == board[8] && board[7] == Spielfeld::X {
+        Some(true)
+    } else if board[6] == board[7] && board[7] == board[8] && board[7] == Spielfeld::O {
+        Some(false)
+    } else {
+        None
+    }
+}
